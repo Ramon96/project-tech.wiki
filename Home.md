@@ -8,9 +8,9 @@ Both party's can engage a conversation whenever they like. Zodimaniac will make 
 
 
 ## Table of content 
-[1.1 Competitor analysis](https://github.com/Ramon96/project-tech/wiki/1.1-Competitor-analysis)
-[1.2 Defining user search](https://github.com/Ramon96/project-tech/wiki/1.2-Defining-user-search)
-[1.3 Playful user interactions](https://github.com/Ramon96/project-tech/wiki/1.3-Playful-user-interactions)
-[1.4 Define user actions](https://github.com/Ramon96/project-tech/wiki/1.4-Define-user-actions)
-[1.5 Job stories featured aimed](https://github.com/Ramon96/project-tech/wiki/1.5-Job-stories-featured-aimed)
-[1.6 Branding](https://github.com/Ramon96/project-tech/wiki/1.6-Branding)
+* [1.1 Competitor analysis](https://github.com/Ramon96/project-tech/wiki/1.1-Competitor-analysis)
+* [1.2 Defining user search](https://github.com/Ramon96/project-tech/wiki/1.2-Defining-user-search)
+* [1.3 Playful user interactions](https://github.com/Ramon96/project-tech/wiki/1.3-Playful-user-interactions)
+* [1.4 Define user actions](https://github.com/Ramon96/project-tech/wiki/1.4-Define-user-actions)
+* [1.5 Job stories featured aimed](https://github.com/Ramon96/project-tech/wiki/1.5-Job-stories-featured-aimed)
+* [1.6 Branding](https://github.com/Ramon96/project-tech/wiki/1.6-Branding)
