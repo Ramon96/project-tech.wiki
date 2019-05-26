@@ -1,4 +1,5 @@
-#Welcome to the project-tech wiki!
+# **Zodi**mani**ac**
+![Zodimaniac's App Icon](https://github.com/Ramon96/project-tech/blob/master/Assets/app_icon.png?raw=true)
 
 ## Het idee
 Mijn idee voor project tech is om singles te matchen op basis van hun sterrenbeeld.
