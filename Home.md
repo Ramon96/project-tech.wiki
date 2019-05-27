@@ -9,6 +9,9 @@ Both party's can engage a conversation whenever they like. Zodimaniac will make 
 # Target audience
 According to [theatlantic](https://www.theatlantic.com/health/archive/2018/01/the-new-age-of-astrology/550034/) and [independent](https://www.independent.co.uk/life-style/horoscopes-millennials-why-do-so-many-believe-zodiac-star-signs-a7531806.html) many millennials are interested in astrology. Given this fact, I target the dating app to this group and for this reason I chose for a mobile design approach. 
 
+# Business model
+Team Zodimaniac is not fond of collecting and selling personal data as a personal business model (We are looking at you other dating sites). Instead we offer a premium account membership for €5,99. With this membership you will be able to see who has liked you. You will also receive notifications when the horoscope is in your favour. You will be able to un-subscribe whenever you see fit.
+
 ## Table of content 
 * [1.1 Competitor analysis](https://github.com/Ramon96/project-tech/wiki/1.1-Competitor-analysis)
 * [1.2 Defining user search](https://github.com/Ramon96/project-tech/wiki/1.2-Defining-user-search)
