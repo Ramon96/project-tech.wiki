@@ -22,6 +22,7 @@ Team Zodimaniac is not fond of collecting and selling personal data as a persona
 * [1.7 Sitemap](https://github.com/Ramon96/project-tech/wiki/1.7-Sitemap)
 * [1.8 Wireframes](https://github.com/Ramon96/project-tech/wiki/1.8-Wireframes)
 * [1.9 Requirement list](https://github.com/Ramon96/project-tech/wiki/1.9-Requirement-list)
+* [2.1 Usability test](https://github.com/Ramon96/project-tech/wiki/2.1-Usability-test)
 
 # Sources
 Fb guy
